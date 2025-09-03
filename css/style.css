@@ -1,0 +1,267 @@
+/******************************************************************************
+HTML
+******************************************************************************/
+
+html {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  scroll-behavior: smooth;
+  text-decoration: none;
+}
+
+/******************************************************************************
+Header
+******************************************************************************/
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1vw 10vw;
+}
+
+header div {
+  display: flex;
+  align-items: center;
+}
+
+header h2 {
+  margin-left: 0.5vw;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+header ul {
+  display: flex;
+  text-align: center;
+  align-items: center;
+}
+
+header li {
+  margin: 0 1vw;
+}
+
+header li a.atual {
+  font-weight: bold;
+}
+
+header li a {
+  color: #201f1f;
+  font-size: 1.1rem;
+}
+
+/******************************************************************************
+Banner
+******************************************************************************/
+
+.banner {
+  margin: 1vw 10vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.esquerdaBanner {
+  margin-right: 2rem;
+}
+
+.direitaBanner h3 {
+  font-size: 3.5rem;
+  margin: 1vw 2vw 1vw 4vw;
+  color: black;
+}
+
+.direitaBanner span.cor {
+  color: #458ff6;
+  text-decoration: none;
+}
+
+.direitaBanner p {
+  margin: 1vw 18vw 1vw 4vw;
+  font-size: 1.1rem;
+  font-weight: normal;
+  color: #00000086;
+}
+
+.direitaBanner button {
+  background-color: #458ff6;
+  margin: 1vw 2vw 1vw 4vw;
+  padding: 15px;
+  width: 200px;
+  border-radius: 55px;
+  transition: all 0.3s ease;
+}
+
+.direitaBanner button:hover {
+  transform: translateY(-5px);
+}
+
+.direitaBanner a {
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/******************************************************************************
+Cuidados
+******************************************************************************/
+
+.cuidados {
+  margin: 1vw 10vw;
+  text-align: center;
+  align-items: center;
+}
+
+.cuidados h3 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.cuidados div.LinhaCuidados {
+  padding: 1px;
+  width: 33%;
+  background-color: black;
+  margin: 1vw auto;
+}
+
+.cuidados p {
+  font-size: 1rem;
+  width: 50%;
+  margin: 1vw auto;
+}
+
+.cuidados ul {
+  margin: 3vw 5vw;
+  display: flex;
+  align-items: center;
+}
+
+.cuidados ul li {
+  text-align: left;
+  margin: 1vw 2vw;
+  width: 33%;
+  height: 300px;
+  justify-items: left;
+  border: 2px;
+  border-style: solid;
+  border-radius: 15px;
+  border-color: #458ff6;
+  transition: all 0.3s ease;
+}
+
+.cuidados ul li:hover {
+  transform: translateY(-5px);
+}
+
+.cuidados ul li img {
+  margin: 1vw 1vw;
+}
+
+.cuidados ul li h4 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 1vw 1vw;
+}
+
+.cuidados ul li p {
+  font-size: 0.9rem;
+  font-weight: normal;
+  margin: 1vw 1vw;
+  width: 100%;
+}
+
+.cuidados button {
+  background-color: white;
+  margin: 1vw 2vw 1vw 4vw;
+  border: 2px solid;
+  border-color: #458ff6;
+  padding: 15px;
+  width: 200px;
+  border-radius: 55px;
+  transition: all 0.3s ease;
+}
+
+.cuidados button:hover {
+  transform: translateY(-5px);
+}
+
+.cuidados a {
+  color: #458ff6;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/******************************************************************************
+Depoimentos
+******************************************************************************/
+
+.depoimentos {
+  background-color: #5a98f2;
+  border-radius: 15px;
+  margin: 5vw 11vw;
+  padding: 5vw;
+  color: white;
+  align-items: center;
+  text-align: center;
+}
+
+.depoimentos div.LinhaDepoimentos {
+  padding: 1px;
+  width: 20%;
+  background-color: white;
+  margin: 1vw auto;
+}
+
+.depoimentos h3 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.depoimentos div.FotoETexto {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  align-content: center;
+  width: 50%;
+  margin: 0 auto;
+}
+
+.depoimentos div.FotoETexto p {
+  width: 55%;
+  font-weight: 100;
+}
+
+/******************************************************************************
+Footer
+******************************************************************************/
+
+footer {
+  padding: 2vw 15vw   ;
+  background-color: #5a98f2;
+  color: white;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+footer div.esquerda p {
+    margin: 2vw;
+}
+
+footer div.direita p {
+    font-weight: bold;
+    margin: 1vw 0;
+    font-size: 1.2rem;
+}
+
+footer div.direita a {
+    color: white;
+    text-decoration: none;
+}
+
+footer div.direita li {
+    margin: .5vw 0;
+}
